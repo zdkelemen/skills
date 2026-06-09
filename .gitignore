@@ -1,0 +1,6 @@
+# Machine-local Claude Code config — not part of the published skills
+.claude/
+
+# Skills not published to this public repo
+add-nng-atlassian-mcp/
+kepano-obsidian-skills-obsidian-markdown/
